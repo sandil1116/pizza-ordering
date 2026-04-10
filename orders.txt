@@ -1,0 +1,101 @@
+Receipt - AnujaDate: 2026-01-11T13:04:03.631558100----------------------------------------1. NonVegPizza Pizza (MEDIUM, MEDIUM)
+Left: Cheese
+Right: Paneer
+Price: LKR 2800.00----------------------------------------Total: LKR 2800.00
+========================================Receipt - anujaDate: 2026-01-11T13:06:14.426190500----------------------------------------1. VegPizza Pizza (LARGE, MILD)
+Left: Capsicum
+Right: Cheese
+Price: LKR 2850.00----------------------------------------Total: LKR 2850.00
+========================================Receipt - ssssDate: 2026-01-11T13:09:12.750917100----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: Onion
+Right: None
+Price: LKR 1400.002. VegPizza Pizza (SMALL, NONE)
+Left: Onion
+Right: None
+Price: LKR 1400.00----------------------------------------Total: LKR 2800.00
+========================================Receipt - AnujaDate: 2026-01-11T13:11:09.847725300----------------------------------------1. NonVegPizza Pizza (SMALL, NONE)
+Left: None
+Right: Cheese
+Price: LKR 1800.00----------------------------------------Total: LKR 1800.00
+========================================Receipt - anujaDate: 2026-01-11T13:17:57.979985600----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: Cheese
+Right: Olives
+Price: LKR 1600.00----------------------------------------Total: LKR 1600.00
+========================================Receipt - AnujaDate: 2026-01-12T14:05:24.588847700----------------------------------------1. NonVegPizza Pizza (MEDIUM, NONE)
+Left: Tomato
+Right: Mushroom
+Price: LKR 2700.00----------------------------------------Total: LKR 2700.00
+========================================Receipt - shainiDate: 2026-01-12T15:56:32.736717900----------------------------------------1. NonVegPizza Pizza (LARGE, HOT)
+Left: Mushroom
+Right: BBQ Sauce
+Price: LKR 3550.00----------------------------------------Total: LKR 3550.00
+========================================Receipt - anujaDate: 2026-01-12T16:09:42.199473200----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: 🍅 Tomato
+Right: 🫑 Capsicum
+Price: LKR 1600.00----------------------------------------Total: LKR 1600.00
+========================================Receipt - swwDate: 2026-01-12T16:10:03.988675800----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: 🫑 Capsicum
+Right: 🍄 Mushroom
+Price: LKR 1600.00----------------------------------------Total: LKR 1600.00
+========================================Receipt - anujaDate: 2026-01-12T16:13:29.430009300----------------------------------------1. NonVegPizza Pizza (LARGE, HOT)
+Left: Pineapple
+Right: BBQ Sauce
+Price: LKR 3550.00----------------------------------------Total: LKR 3550.00
+========================================Receipt - q23eDate: 2026-01-12T16:14:44.717392700----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: Corn
+Right: Corn
+Price: LKR 1400.00----------------------------------------Total: LKR 1400.00
+========================================Receipt - qwwDate: 2026-01-12T16:16:19.891263900----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: Capsicum
+Right: Corn
+Price: LKR 1600.00----------------------------------------Total: LKR 1600.00
+========================================Receipt - qwwDate: 2026-01-12T16:16:19.891263900----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: Capsicum
+Right: Corn
+Price: LKR 1600.00----------------------------------------Total: LKR 1600.00
+========================================Receipt - wewDate: 2026-01-12T16:17:00.985190----------------------------------------1. VegPizza Pizza (SMALL, NONE)
+Left: Tomato
+Right: Mushroom
+Price: LKR 1600.00----------------------------------------Total: LKR 1600.00
+========================================Receipt - MadushikaDate: 2026-01-12T16:26:02.153160900----------------------------------------1. NonVegPizza Pizza (LARGE, HOT)
+Left: Capsicum
+Right: Pineapple
+Price: LKR 3550.00----------------------------------------Total: LKR 3550.00
+========================================Receipt - userDate: 2026-01-13T18:09:22.470157500----------------------------------------1. VegPizza Pizza (MEDIUM, MEDIUM)
+Left: Onion
+Right: Corn
+Price: LKR 2300.00----------------------------------------Total: LKR 2300.00
+========================================Receipt - ShenoDate: 2026-01-13T18:12:56.023373300----------------------------------------1. VegPizza Pizza (MEDIUM, MILD)
+Left: Tomato
+Right: Onion
+Price: LKR 2250.00----------------------------------------Total: LKR 2250.00
+========================================Receipt - userDate: 2026-01-15T11:24:44.637231400----------------------------------------1. NonVegPizza Pizza (SMALL, MILD)
+Left: Onion
+Right: Mushroom
+Price: LKR 2150.00----------------------------------------Total: LKR 2150.00
+========================================Receipt - adssDate: 2026-01-15T12:33:52.193916600----------------------------------------1. VegPizza Pizza (LARGE, MILD)
+Left: Capsicum
+Right: Pineapple
+Price: LKR 2850.002. NonVegPizza Pizza (LARGE, MILD)
+Left: Capsicum
+Right: Pineapple
+Price: LKR 3450.00----------------------------------------Total: LKR 6300.00
+========================================Receipt - anujaaaajajajaja
+Date: 2026-01-15T15:23:49.083772500
+----------------------------------------
+1. NonVegPizza Pizza (MEDIUM, MEDIUM)
+Left: Tomato
+Right: Corn
+Price: LKR 2800.00
+----------------------------------------
+Total: LKR 2800.00
+========================================Receipt - sheno
+Date: 2026-01-15T16:15:39.933587300
+----------------------------------------
+1. NonVegPizza Pizza (LARGE, MILD)
+Left: Tomato
+Right: Onion
+Price: LKR 3450.00
+----------------------------------------
+Total: LKR 3450.00
+========================================
